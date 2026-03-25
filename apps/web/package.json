@@ -12,13 +12,17 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@workspace/ui": "workspace:*",
     "@next/third-parties": "catalog:",
+    "@notionhq/client": "^5.14.0",
+    "@vercel/og": "^0.11.1",
+    "@workspace/ui": "workspace:*",
     "lucide-react": "catalog:",
     "next": "catalog:",
     "next-themes": "catalog:",
     "react": "catalog:",
-    "react-dom": "catalog:"
+    "react-dom": "catalog:",
+    "react-globe.gl": "^2.37.0",
+    "three": "^0.183.2"
   },
   "devDependencies": {
     "@types/node": "catalog:",

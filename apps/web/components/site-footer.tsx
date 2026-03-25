@@ -2,33 +2,30 @@ import { siteConfig } from '@/config/site'
 
 export function SiteFooter() {
   return (
-    <footer className="border-grid border-t">
+    <footer className="border-t border-border/50">
       <div className="container-wrapper">
         <div className="container py-4">
-          <div className="text-balance text-center text-sm leading-loose text-muted-foreground md:text-left flex justify-between">
+          <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>
               Built by{' '}
               <a
                 href={siteConfig.links.homepage}
                 target="_blank"
                 rel="noreferrer"
-                className="font-medium underline underline-offset-4"
+                className="font-medium hover:text-foreground transition-colors"
               >
                 busyhe
               </a>
-              .
             </span>
             <span>
-              The source code is available on{' '}
               <a
-                href={siteConfig.url}
+                href={siteConfig.links.github}
                 target="_blank"
                 rel="noreferrer"
-                className="font-medium underline underline-offset-4"
+                className="font-medium hover:text-foreground transition-colors"
               >
-                GitHub
+                Source
               </a>
-              .
             </span>
           </div>
         </div>
